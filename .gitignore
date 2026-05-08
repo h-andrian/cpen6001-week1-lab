@@ -1,0 +1,27 @@
+# Model artifacts — terlalu besar untuk Git
+*.pkl
+*.h5
+*.pt
+*.onnx
+
+# Dataset
+*.csv
+*.parquet
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Log files
+nohup.out
+*.log
+
+# Environment variables dan secrets
+.env
+secrets/
+
+# OS files
+.DS_Store
+Thumbs.db
